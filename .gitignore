@@ -1,0 +1,12 @@
+.next/
+.venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+*.pyc
+experiments/
+.cache/
+*.docx
+*.pdf
+*.json
+*.env
